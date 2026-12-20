@@ -1,0 +1,24 @@
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 5px;
+}
+
+.field input {
+  padding: 8px;
+  border: 1px solid #cbd3ca;
+  border-radius: 4px;
+}
+
+.form button {
+  padding: 10px;
+  border: 0;
+  border-radius: 4px;
+  background: #355c43;
+  color: #fff;
+  cursor: pointer;
+}
